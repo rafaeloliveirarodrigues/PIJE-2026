@@ -53,7 +53,6 @@ A semente é 42. Num portátil, tudo demora entre cinco e dez minutos.
 | `resultados/` | Tabelas CSV e JSON citadas no texto |
 | `app/data/` | Modelos e tabelas exportados para a aplicação |
 | `figuras/` | Figuras do trabalho |
-| `versao_1/` | Primeira versão, guardada para comparação |
 | `protocolo.md` | Plano escrito antes de treinar os modelos, com a lista do que foi acrescentado depois |
 | `GUIA_DE_AUDITORIA.md` | Onde está a prova de cada afirmação e onde um auditor deve começar |
 | `dicionario_dados.md` | Ficheiros de origem, problemas encontrados e construção das variáveis |
