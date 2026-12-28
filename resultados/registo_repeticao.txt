@@ -1,0 +1,149 @@
+[('Todos os certificados', 50862), ('Habitação', 46402), ('Certificado definitivo', 39805), ('Contexto existente', 38687), ('Presente nos dois ficheiros', 37722), ('Freguesia de Cascais', 37681), ('Área útil de pelo menos 10 m2', 37678), ('Emitido em 2015-2023', 33016)]
+(33016, 33) 5773
+{'modelo': 'logistica', 'log_loss': np.float64(0.857246181470577), 'dp': np.float64(0.018890862319441197)}
+{'modelo': 'floresta_5', 'log_loss': np.float64(0.8484182392320008), 'dp': np.float64(0.020882875758693367)}
+{'modelo': 'floresta_20', 'log_loss': np.float64(0.8560491018585819), 'dp': np.float64(0.020275697265736244)}
+  File "/sessions/mcp-634d139fd1d6f57536c2d634/.claude-science/hosted/state/cc/32cedee36726fcd6/compute.envs/gen/54e944edd7362c0e531d4975a2713e4a4a1a220462fc688f9d978d991afdeab2/lib/python3.10/site-packages/joblib/externals/loky/backend/context.py", line 272, in _count_physical_cores
+    raise ValueError(f"found {cpu_count_physical} physical cores < 1")
+{'modelo': 'hgb_0.05_15_20', 'log_loss': np.float64(0.8426214708466355), 'dp': np.float64(0.02299745342093795)}
+{'modelo': 'hgb_0.05_31_20', 'log_loss': np.float64(0.8441568587969634), 'dp': np.float64(0.023459225183918648)}
+{'modelo': 'hgb_0.05_15_60', 'log_loss': np.float64(0.8421548829543359), 'dp': np.float64(0.022028237567600573)}
+{'modelo': 'hgb_0.03_31_60', 'log_loss': np.float64(0.8438120546841894), 'dp': np.float64(0.021632546510042296)}
+{'modelo': 'hgb_0.05_63_60', 'log_loss': np.float64(0.8502977656617446), 'dp': np.float64(0.02319132477758793)}
+bootstrap 0
+bootstrap 200
+bootstrap 400
+bootstrap 600
+bootstrap 800
+{'validacao': 'aleatória', 'nivel': 'A', 'auc_abaixoC': 0.7312347212377499, 'auc_EF': 0.7090009073374879, 'exatidao_eq': 0.6669307509123248, 'EF_captadas_10': np.float64(0.24927953890489912)}
+{'validacao': 'perfis separados', 'nivel': 'A', 'auc_abaixoC': 0.7266145957276094, 'auc_EF': 0.7060244645224966, 'exatidao_eq': 0.6633128153050831, 'EF_captadas_10': np.float64(0.24794153972828326)}
+{'validacao': 'aleatória', 'nivel': 'B', 'auc_abaixoC': 0.7867467554303632, 'auc_EF': 0.7711277554824741, 'exatidao_eq': 0.7019262746565235, 'EF_captadas_10': np.float64(0.2941539728283244)}
+{'validacao': 'perfis separados', 'nivel': 'B', 'auc_abaixoC': 0.7844760875838145, 'auc_EF': 0.7689922200149601, 'exatidao_eq': 0.7001487631281234, 'EF_captadas_10': np.float64(0.29785920131741456)}
+{'validacao': 'aleatória', 'nivel': 'C', 'auc_abaixoC': 0.8131681707883003, 'auc_EF': 0.8057895230511547, 'exatidao_eq': 0.7252683155322365, 'EF_captadas_10': np.float64(0.3100041169205434)}
+{'validacao': 'perfis separados', 'nivel': 'C', 'auc_abaixoC': 0.8119641530226234, 'auc_EF': 0.8053140907359964, 'exatidao_eq': 0.7236782425759479, 'EF_captadas_10': np.float64(0.31556195965417866)}
+{'validacao': 'aleatória', 'nivel': 'D', 'auc_abaixoC': 0.8258987560229554, 'auc_EF': 0.8260226308258578, 'exatidao_eq': 0.7340207689361209, 'EF_captadas_10': np.float64(0.34746809386578836)}
+{'validacao': 'perfis separados', 'nivel': 'D', 'auc_abaixoC': 0.8242976044396059, 'auc_EF': 0.8261651684297501, 'exatidao_eq': 0.7329898567895076, 'EF_captadas_10': np.float64(0.34643886372993)}
+{'validacao': 'freguesia de fora', 'nivel': 'A', 'auc_abaixoC': 0.7199039601342813, 'auc_EF': 0.700761082959466, 'exatidao_eq': 0.6580814233157253, 'EF_captadas_10': np.float64(0.246191848497324)}
+{'validacao': 'freguesia de fora', 'nivel': 'B', 'auc_abaixoC': 0.7779908289779713, 'auc_EF': 0.7636060821288813, 'exatidao_eq': 0.6940911567595174, 'EF_captadas_10': np.float64(0.2953890489913545)}
+{'validacao': 'freguesia de fora', 'nivel': 'C', 'auc_abaixoC': 0.8074026418339987, 'auc_EF': 0.8002557331479616, 'exatidao_eq': 0.718237513250608, 'EF_captadas_10': np.float64(0.3060930424042816)}
+FIM
+  File "/sessions/mcp-634d139fd1d6f57536c2d634/.claude-science/hosted/state/cc/32cedee36726fcd6/compute.envs/gen/54e944edd7362c0e531d4975a2713e4a4a1a220462fc688f9d978d991afdeab2/lib/python3.10/site-packages/joblib/externals/loky/backend/context.py", line 272, in _count_physical_cores
+    raise ValueError(f"found {cpu_count_physical} physical cores < 1")
+id por ano em Cascais:
+           0.01      0.50      0.99
+ano                               
+2015  23879609  24393571  24894866
+2016  24900917  25375494  25873882
+2017  25888877  26437462  27081219
+2018  27084862  27650857  28296876
+2019  28308793  28924653  29548607
+2020  29557377  30175800  30746614
+2021  30750348  31453767  32029480
+2022  32036739  32742595  33815067
+2023  33534188  34173173  35100877
+corte de id (cerca de out. 2023): 34555882
+AML recentes 105352 {'LISBOA': 29891, 'SINTRA': 12308, 'CASCAIS': 7493, 'OEIRAS': 6666, 'AMADORA': 6550, 'LOURES': 5898, 'ALMADA': 5657, 'SEIXAL': 5216, 'SETUBAL': 4706, 'VILA FRANCA DE XIRA': 3904, 'ODIVELAS': 3712, 'BARREIRO': 2942, 'MAFRA': 2349, 'MOITA': 2192, 'PALMELA': 1852, 'SESIMBRA': 1851, 'MONTIJO': 1598, 'ALCOCHETE': 567}
+    n_ficheiro  previsto_EF  previsto_abaixoC  pct_ate_1990             concelho  pct_EF_publicada  certificados
+0          567        18.47              0.45          0.32            Alcochete              20.8           701
+1         5657        20.32              0.55          0.63               Almada              20.9          7506
+2         6550        16.68              0.49          0.63              Amadora              16.9          9162
+3         2942        19.51              0.51          0.68             Barreiro              19.3          3717
+4         7493        17.82              0.50          0.54              Cascais              15.3         10798
+5        29891        17.99              0.48          0.59               Lisboa              18.0         44394
+6         5898        17.58              0.49          0.58               Loures              21.9          8425
+7         2349        18.46              0.47          0.33                Mafra              22.9          3041
+8         2192        24.24              0.61          0.67                Moita              26.7          2992
+9         1598        20.83              0.49          0.41              Montijo              23.6          2107
+10        3712        17.42              0.49          0.61             Odivelas              20.2          4917
+11        6666        16.47              0.48          0.58               Oeiras              17.3          9417
+12        1852        21.02              0.51          0.38              Palmela              26.4          2397
+13        5216        17.33              0.50          0.57               Seixal              19.4          6577
+14        1851        20.23              0.52          0.33             Sesimbra              20.2          2474
+15        4706        19.78              0.53          0.49              Setúbal              19.6          7735
+16       12308        18.91              0.52          0.53               Sintra              22.5         16258
+17        3904        19.22              0.52          0.58  Vila Franca de Xira              23.5          5087
+Spearman sem Cascais SignificanceResult(statistic=np.float64(0.6854691662401695), pvalue=np.float64(0.002388331712600159)) só idade SignificanceResult(statistic=np.float64(-0.2918455484171026), pvalue=np.float64(0.2556976909059572)) erro medio abs 2.144956360646878 referencia: media 2.2615916955017306
+   nivel          decisao fragilidades     n  pct_habitacoes  abaixoC  abaixoC_inf  abaixoC_sup     EF  EF_inf  EF_sup     evidencia
+0      B             agir            0   196           0.023    0.745        0.680        0.801  0.332   0.270   0.400    suficiente
+1      B             agir            1  1064           0.127    0.789        0.763        0.812  0.349   0.321   0.378    suficiente
+2      B             agir            2   610           0.073    0.846        0.815        0.872  0.410   0.371   0.449    suficiente
+3      B             agir            3   112           0.013    0.830        0.750        0.889  0.446   0.358   0.539    suficiente
+4      B             agir        todas  1982           0.237    0.804        0.786        0.821  0.371   0.350   0.393    suficiente
+5      B          auditar            0   954           0.114    0.541        0.509        0.572  0.148   0.127   0.172    suficiente
+6      B          auditar            1  2574           0.307    0.692        0.674        0.710  0.263   0.247   0.281    suficiente
+7      B          auditar            2   169           0.020    0.491        0.417        0.566  0.166   0.117   0.229    suficiente
+8      B          auditar            3    15           0.002    0.133        0.037        0.379  0.067   0.012   0.298  insuficiente
+9      B          auditar        todas  3712           0.443    0.642        0.626        0.657  0.228   0.215   0.242    suficiente
+10     B  não prioritária            0  2301           0.275    0.099        0.087        0.112  0.015   0.011   0.021    suficiente
+11     B  não prioritária            1   325           0.039    0.302        0.254        0.354  0.083   0.058   0.118    suficiente
+12     B  não prioritária            2    55           0.007    0.309        0.203        0.440  0.036   0.010   0.123    suficiente
+13     B  não prioritária            3     1           0.000    0.000        0.000        0.793  0.000   0.000   0.793  insuficiente
+14     B  não prioritária        todas  2682           0.320    0.128        0.115        0.141  0.024   0.019   0.030    suficiente
+15     C             agir            0   264           0.032    0.822        0.771        0.863  0.371   0.315   0.431    suficiente
+16     C             agir            1  1857           0.222    0.827        0.809        0.843  0.394   0.372   0.417    suficiente
+17     C             agir            2   576           0.069    0.884        0.855        0.907  0.443   0.403   0.484    suficiente
+18     C             agir            3   108           0.013    0.861        0.783        0.914  0.463   0.372   0.557    suficiente
+19     C             agir        todas  2805           0.335    0.839        0.825        0.852  0.405   0.387   0.423    suficiente
+20     C          auditar            0   872           0.104    0.549        0.516        0.582  0.140   0.118   0.165    suficiente
+21     C          auditar            1  1672           0.200    0.646        0.623        0.668  0.196   0.178   0.216    suficiente
+22     C          auditar            2   162           0.019    0.531        0.454        0.606  0.148   0.102   0.211    suficiente
+23     C          auditar            3    11           0.001    0.091        0.016        0.377  0.091   0.016   0.377  insuficiente
+24     C          auditar        todas  2717           0.324    0.606        0.587        0.624  0.175   0.161   0.190    suficiente
+25     C  não prioritária            0  2315           0.276    0.083        0.073        0.095  0.009   0.006   0.014    suficiente
+26     C  não prioritária            1   434           0.052    0.240        0.202        0.282  0.037   0.023   0.059    suficiente
+27     C  não prioritária            2    96           0.011    0.219        0.148        0.311  0.010   0.002   0.057    suficiente
+28     C  não prioritária            3     9           0.001    0.111        0.020        0.435  0.000   0.000   0.299  insuficiente
+29     C  não prioritária        todas  2854           0.341    0.112        0.101        0.124  0.013   0.010   0.018    suficiente
+                 grupo     n  pct_abaixoC  pct_EF  previsto_abaixoC  previsto_EF  auc_abaixoC  auc_EF  auditar  cobertura_abaixoC  cobertura_C_ou_melhor
+0                 2022  3412        0.478   0.169             0.467        0.178        0.878   0.850    0.324              0.904                  0.929
+1                 2023  4964        0.542   0.216             0.518        0.196        0.843   0.796    0.325              0.940                  0.858
+2          ALCABIDECHE  1492        0.560   0.246             0.539        0.215        0.871   0.793    0.235              0.955                  0.838
+3  CARCAVELOS E PAREDE  1579        0.513   0.193             0.486        0.178        0.839   0.801    0.406              0.914                  0.922
+4    CASCAIS E ESTORIL  3322        0.493   0.168             0.481        0.178        0.861   0.830    0.371              0.919                  0.918
+5  S. DOMINGOS DE RANA  1983        0.522   0.212             0.502        0.196        0.866   0.827    0.249              0.924                  0.845
+                                                                 ensaio  auc_abaixoC  auc_EF
+0                                nível C, treino 2015-2020 (referência)        0.860   0.819
+1                                             nível C, treino 2016-2020        0.862   0.817
+2                                      nível C sem equipamentos solares        0.855   0.818
+3                                                      nível C sem área        0.860   0.817
+4  ILUSTRAÇÃO DE FUGA: nível C + emissões de CO2 do próprio certificado        0.961   0.952
+5                      modelo portátil (sem freguesia, área e sistemas)        0.827   0.780
+/sessions/mcp-634d139fd1d6f57536c2d634/.claude-science/hosted/state/cc/32cedee36726fcd6/compute.envs/gen/54e944edd7362c0e531d4975a2713e4a4a1a220462fc688f9d978d991afdeab2/lib/python3.10/site-packages/joblib/externals/loky/backend/context.py:134: UserWarning: Could not find the number of physical cores for the following reason:
+found 0 physical cores < 1
+Returning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.
+  warnings.warn(
+  File "/sessions/mcp-634d139fd1d6f57536c2d634/.claude-science/hosted/state/cc/32cedee36726fcd6/compute.envs/gen/54e944edd7362c0e531d4975a2713e4a4a1a220462fc688f9d978d991afdeab2/lib/python3.10/site-packages/joblib/externals/loky/backend/context.py", line 272, in _count_physical_cores
+    raise ValueError(f"found {cpu_count_physical} physical cores < 1")
+177 iteracoes ['freguesia', 'tipo', 'zv', 'parede', 'caixilharia', 'vidro', 'cobertura', 'pavimento'] ['periodo_ord', 'pisos', 'area', 'eq_AQS:Esquentador', 'eq_AQS:Caldeira', 'eq_AQ:Caldeira', 'eq_AQ:Recuperador de calor', 'eq_AQS:Termoacumulador', 'eq_AR:Split', 'eq_AQ:Split', 'eq_AR:Multi-Split', 'eq_AQ:Multi-Split', 'eq_AQS:Painel solar térmico', 'eq_AQ:Radiadores ou acumuladores fixos', 'eq_AQ:Salamandra', 'eq_nenhum registado']
+{
+"auc_abaixoC": 0.8599060117109837,
+"auc_EF": 0.8044709996911905,
+"exatidao": 0.7829512893982808,
+"auditar": 0.4066380133715377,
+"agir": 0.26241642788920727,
+"nao": 0.330945558739255,
+"cobertura_abaixoC": 0.9314656170409817,
+"cobertura_C_ou_melhor": 0.9221099334483609,
+"captadas10": 0.27487864077669905,
+"n_teste": 8376,
+"n_EF": 1648,
+"concordancia_com_boosting": 0.8172158548233047
+}
+            decisao fragilidades     n  abaixoC     EF  suficiente
+0              agir            0   204    0.838  0.397        True
+1              agir            1  1352    0.845  0.391        True
+2              agir            2   538    0.887  0.459        True
+3              agir            3   104    0.885  0.481        True
+4              agir        todas  2198    0.856  0.413        True
+5           auditar            0   976    0.546  0.144        True
+6           auditar            1  2201    0.675  0.244        True
+7           auditar            2   209    0.574  0.153        True
+8           auditar            3    20    0.150  0.050       False
+9           auditar        todas  3406    0.629  0.209        True
+10  não prioritária            0  2271    0.081  0.008        True
+11  não prioritária            1   410    0.224  0.024        True
+12  não prioritária            2    87    0.218  0.011        True
+13  não prioritária            3     4    0.000  0.000       False
+14  não prioritária        todas  2772    0.107  0.011        True
+[{'visitas': 1, 'modelo': 0.039, 'antigo': 0.028}, {'visitas': 2, 'modelo': 0.071, 'antigo': 0.053}, {'visitas': 3, 'modelo': 0.098, 'antigo': 0.076}, {'visitas': 5, 'modelo': 0.16, 'antigo': 0.119}, {'visitas': 8, 'modelo': 0.231, 'antigo': 0.155}, {'visitas': 10, 'modelo': 0.275, 'antigo': 0.179}, {'visitas': 12, 'modelo': 0.313, 'antigo': 0.202}, {'visitas': 15, 'modelo': 0.356, 'antigo': 0.235}, {'visitas': 20, 'modelo': 0.453, 'antigo': 0.291}, {'visitas': 25, 'modelo': 0.535, 'antigo': 0.347}, {'visitas': 30, 'modelo': 0.615, 'antigo': 0.403}, {'visitas': 35, 'modelo': 0.688, 'antigo': 0.46}, {'visitas': 40, 'modelo': 0.763, 'antigo': 0.517}, {'visitas': 45, 'modelo': 0.816, 'antigo': 0.576}, {'visitas': 50, 'modelo': 0.88, 'antigo': 0.644}]
+TUDO_OK

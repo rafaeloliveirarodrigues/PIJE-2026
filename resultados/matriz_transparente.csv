@@ -1,0 +1,16 @@
+decisao,fragilidades,n,abaixoC,EF,suficiente
+agir,0,204,0.838,0.397,True
+agir,1,1352,0.845,0.391,True
+agir,2,538,0.887,0.459,True
+agir,3,104,0.885,0.481,True
+agir,todas,2198,0.856,0.413,True
+auditar,0,976,0.546,0.144,True
+auditar,1,2201,0.675,0.244,True
+auditar,2,209,0.574,0.153,True
+auditar,3,20,0.15,0.05,False
+auditar,todas,3406,0.629,0.209,True
+não prioritária,0,2271,0.081,0.008,True
+não prioritária,1,410,0.224,0.024,True
+não prioritária,2,87,0.218,0.011,True
+não prioritária,3,4,0.0,0.0,False
+não prioritária,todas,2772,0.107,0.011,True

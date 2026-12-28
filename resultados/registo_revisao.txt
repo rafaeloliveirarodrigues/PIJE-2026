@@ -1,0 +1,67 @@
+  File "/sessions/mcp-634d139fd1d6f57536c2d634/.claude-science/hosted/state/cc/32cedee36726fcd6/compute.envs/gen/54e944edd7362c0e531d4975a2713e4a4a1a220462fc688f9d978d991afdeab2/lib/python3.10/site-packages/joblib/externals/loky/backend/context.py", line 272, in _count_physical_cores
+    raise ValueError(f"found {cpu_count_physical} physical cores < 1")
+corte de id 31431665 mal separados 9 de 2883
+                                                    desenho      teste  n_treino  n_limiares  n_teste  auc_abaixoC  auc_EF  EF_em_100_visitas  cobertura_abaixoC  cobertura_C_ou_melhor  auditar  lim_nao  lim_agir
+0                 original: treino 2015-2020, limiares 2021       2022     21547        3093     3412        0.878   0.850             61.290              0.904                  0.929    0.324    0.408     0.682
+1                 original: treino 2015-2020, limiares 2021       2023     21547        3093     4964        0.843   0.796             56.855              0.940                  0.858    0.325    0.408     0.682
+2                 original: treino 2015-2020, limiares 2021  2022-2023     21547        3093     8376        0.860   0.819             58.115              0.926                  0.889    0.324    0.408     0.682
+3   treino até junho de 2021, limiares 2.º semestre de 2021       2022     23022        1618     3412        0.878   0.848             59.238              0.909                  0.917    0.305    0.415     0.698
+4   treino até junho de 2021, limiares 2.º semestre de 2021       2023     23022        1618     4964        0.845   0.797             56.452              0.944                  0.836    0.297    0.415     0.698
+5   treino até junho de 2021, limiares 2.º semestre de 2021  2022-2023     23022        1618     8376        0.861   0.818             57.876              0.931                  0.871    0.300    0.415     0.698
+6        treino 2015-2020, limiares só 2.º semestre de 2021       2022     21547        1618     3412        0.878   0.850             61.290              0.914                  0.918    0.315    0.410     0.697
+7        treino 2015-2020, limiares só 2.º semestre de 2021       2023     21547        1618     4964        0.843   0.796             56.855              0.947                  0.828    0.295    0.410     0.697
+8        treino 2015-2020, limiares só 2.º semestre de 2021  2022-2023     21547        1618     8376        0.860   0.819             58.115              0.935                  0.867    0.303    0.410     0.697
+9              treino 2015-2020, limiares revistos com 2022       2023     21547        3412     4964        0.843   0.796             56.855              0.935                  0.786    0.218    0.413     0.682
+10              treino até 2021, limiares revistos com 2022       2023     24640        3412     4964        0.847   0.802             57.661              0.937                  0.797    0.218    0.405     0.690
+11     só regras novas: treino 2.º sem. 2021, limiares 2022       2023      1618        3412     4964        0.833   0.771             46.976              0.935                  0.831    0.300    0.371     0.715
+               modo  fracao      modelo  auc_abaixoC  EF_em_100_visitas     dp  abaixoC_em_agir  abaixoC_em_nao  auditar
+0   resposta errada     0.0  referência        0.860             58.115  0.000            0.839           0.112    0.324
+1   resposta errada     0.0   aplicação        0.860             54.057  0.000            0.856           0.107    0.407
+2   resposta errada     0.1  referência        0.834             52.858  1.183            0.807           0.148    0.311
+3   resposta errada     0.1   aplicação        0.830             48.431  1.103            0.825           0.161    0.384
+4   resposta errada     0.2  referência        0.808             47.936  1.437            0.777           0.183    0.299
+5   resposta errada     0.2   aplicação        0.803             44.195  1.301            0.796           0.202    0.370
+6   resposta errada     0.3  referência        0.779             44.702  1.217            0.747           0.217    0.290
+7   resposta errada     0.3   aplicação        0.772             41.313  1.231            0.767           0.241    0.357
+8   resposta errada     0.5  referência        0.713             38.837  1.544            0.691           0.295    0.291
+9   resposta errada     0.5   aplicação        0.702             35.543  1.256            0.705           0.319    0.352
+10          não sei     0.0  referência        0.860             58.115  0.000            0.839           0.112    0.324
+11          não sei     0.0   aplicação        0.860             54.057  0.000            0.856           0.107    0.407
+12          não sei     0.1  referência        0.851             56.032  0.691            0.830           0.113    0.344
+13          não sei     0.1   aplicação        0.849             51.832  0.723            0.850           0.115    0.422
+14          não sei     0.2  referência        0.840             54.743  0.700            0.819           0.115    0.367
+15          não sei     0.2   aplicação        0.837             50.084  0.674            0.846           0.123    0.443
+16          não sei     0.3  referência        0.827             53.234  0.938            0.807           0.118    0.391
+17          não sei     0.3   aplicação        0.825             47.983  1.087            0.838           0.133    0.465
+18          não sei     0.5  referência        0.791             50.054  1.237            0.767           0.121    0.446
+19          não sei     0.5   aplicação        0.793             44.218  1.308            0.827           0.150    0.527
+                                                modelo  questionarios  EF_em_100_visitas  ic_inf  ic_sup
+0                                           referência           0.10             43.914  39.099  48.725
+1                                           referência           0.20             55.370  49.890  61.129
+2                                           referência           0.30             58.592  52.867  62.294
+3                                           referência           0.40             57.995  54.077  62.723
+4                                           referência           0.50             57.995  54.167  63.648
+5                                           referência           0.75             57.995  53.341  63.475
+6                                           referência           1.00             58.115  53.110  63.313
+7                                            aplicação           0.10             38.663  34.210  43.534
+8                                            aplicação           0.20             49.523  45.220  54.635
+9                                            aplicação           0.30             51.671  47.136  57.161
+10                                           aplicação           0.40             53.580  48.592  58.213
+11                                           aplicação           0.50             54.415  49.950  58.845
+12                                           aplicação           0.75             55.012  50.416  58.824
+13                                           aplicação           1.00             54.057  49.783  58.255
+14  mista: referência no 1.º momento, aplicação no 2.º           0.10             43.914  39.099  48.725
+15  mista: referência no 1.º momento, aplicação no 2.º           0.20             53.341  46.907  56.977
+16  mista: referência no 1.º momento, aplicação no 2.º           0.30             52.625  48.128  57.857
+17  mista: referência no 1.º momento, aplicação no 2.º           0.40             53.938  49.453  59.181
+18  mista: referência no 1.º momento, aplicação no 2.º           0.50             54.296  50.311  59.514
+19  mista: referência no 1.º momento, aplicação no 2.º           0.75             54.296  50.061  58.604
+20  mista: referência no 1.º momento, aplicação no 2.º           1.00             54.057  49.783  58.255
+  isolamento_parede     n    pct  abaixoC     EF   agir  auditar    nao  auc_abaixoC
+0         1. existe  1768  0.211    0.048  0.006  0.001    0.008  0.992        0.934
+1     2. não existe   257  0.031    0.401  0.167  0.307    0.405  0.288        0.769
+2   3. desconhecido  6351  0.758    0.650  0.251  0.429    0.409  0.162        0.774
+iterações 177
+{'C': (0.9930704850360524, 0.021163056552975623, 1.0336667374356345, 0.14812223050026496), 'C_logistica': (0.9891410695290638, 0.041542427151019884, 1.037390158780101, 0.174802071031066)}
+limiares {'C': (np.float64(0.40777316891102555), np.float64(0.6822697817128155)), 'C_logistica': (np.float64(0.3884563678228185), np.float64(0.7084942540483268))}
+FIM06

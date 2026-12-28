@@ -1,0 +1,27 @@
+{'modelo': 'logistica', 'log_loss': np.float64(0.857246181470577), 'dp': np.float64(0.018890862319441197)}
+{'modelo': 'floresta_5', 'log_loss': np.float64(0.8484182392320008), 'dp': np.float64(0.020882875758693367)}
+{'modelo': 'floresta_20', 'log_loss': np.float64(0.8560491018585819), 'dp': np.float64(0.020275697265736244)}
+  File "/sessions/mcp-634d139fd1d6f57536c2d634/.claude-science/hosted/state/cc/32cedee36726fcd6/compute.envs/gen/54e944edd7362c0e531d4975a2713e4a4a1a220462fc688f9d978d991afdeab2/lib/python3.10/site-packages/joblib/externals/loky/backend/context.py", line 272, in _count_physical_cores
+    raise ValueError(f"found {cpu_count_physical} physical cores < 1")
+{'modelo': 'hgb_0.05_15_20', 'log_loss': np.float64(0.8426214708466355), 'dp': np.float64(0.02299745342093795)}
+{'modelo': 'hgb_0.05_31_20', 'log_loss': np.float64(0.8441568587969634), 'dp': np.float64(0.023459225183918648)}
+{'modelo': 'hgb_0.05_15_60', 'log_loss': np.float64(0.8421548829543359), 'dp': np.float64(0.022028237567600573)}
+{'modelo': 'hgb_0.03_31_60', 'log_loss': np.float64(0.8438120546841894), 'dp': np.float64(0.021632546510042296)}
+{'modelo': 'hgb_0.05_63_60', 'log_loss': np.float64(0.8502977656617446), 'dp': np.float64(0.02319132477758793)}
+bootstrap 0
+bootstrap 200
+bootstrap 400
+bootstrap 600
+bootstrap 800
+{'validacao': 'aleatória', 'nivel': 'A', 'auc_abaixoC': 0.7312347212377499, 'auc_EF': 0.7090009073374879, 'exatidao_eq': 0.6669307509123248, 'EF_captadas_10': np.float64(0.24927953890489912)}
+{'validacao': 'perfis separados', 'nivel': 'A', 'auc_abaixoC': 0.7266145957276094, 'auc_EF': 0.7060244645224966, 'exatidao_eq': 0.6633128153050831, 'EF_captadas_10': np.float64(0.24794153972828326)}
+{'validacao': 'aleatória', 'nivel': 'B', 'auc_abaixoC': 0.7867467554303632, 'auc_EF': 0.7711277554824741, 'exatidao_eq': 0.7019262746565235, 'EF_captadas_10': np.float64(0.2941539728283244)}
+{'validacao': 'perfis separados', 'nivel': 'B', 'auc_abaixoC': 0.7844760875838145, 'auc_EF': 0.7689922200149601, 'exatidao_eq': 0.7001487631281234, 'EF_captadas_10': np.float64(0.29785920131741456)}
+{'validacao': 'aleatória', 'nivel': 'C', 'auc_abaixoC': 0.8131681707883003, 'auc_EF': 0.8057895230511547, 'exatidao_eq': 0.7252683155322365, 'EF_captadas_10': np.float64(0.3100041169205434)}
+{'validacao': 'perfis separados', 'nivel': 'C', 'auc_abaixoC': 0.8119641530226234, 'auc_EF': 0.8053140907359964, 'exatidao_eq': 0.7236782425759479, 'EF_captadas_10': np.float64(0.31556195965417866)}
+{'validacao': 'aleatória', 'nivel': 'D', 'auc_abaixoC': 0.8258987560229554, 'auc_EF': 0.8260226308258578, 'exatidao_eq': 0.7340207689361209, 'EF_captadas_10': np.float64(0.34746809386578836)}
+{'validacao': 'perfis separados', 'nivel': 'D', 'auc_abaixoC': 0.8242976044396059, 'auc_EF': 0.8261651684297501, 'exatidao_eq': 0.7329898567895076, 'EF_captadas_10': np.float64(0.34643886372993)}
+{'validacao': 'freguesia de fora', 'nivel': 'A', 'auc_abaixoC': 0.7199039601342813, 'auc_EF': 0.700761082959466, 'exatidao_eq': 0.6580814233157253, 'EF_captadas_10': np.float64(0.246191848497324)}
+{'validacao': 'freguesia de fora', 'nivel': 'B', 'auc_abaixoC': 0.7779908289779713, 'auc_EF': 0.7636060821288813, 'exatidao_eq': 0.6940911567595174, 'EF_captadas_10': np.float64(0.2953890489913545)}
+{'validacao': 'freguesia de fora', 'nivel': 'C', 'auc_abaixoC': 0.8074026418339987, 'auc_EF': 0.8002557331479616, 'exatidao_eq': 0.718237513250608, 'EF_captadas_10': np.float64(0.3060930424042816)}
+FIM
